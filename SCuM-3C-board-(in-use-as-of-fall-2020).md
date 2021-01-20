@@ -1,0 +1,1 @@
+https://github.com/PisterLab/scum-dev-board/blob/master/scum3c_devboard/scum3c_devboard_surface_mount_components.jpeg

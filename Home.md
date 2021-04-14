@@ -5,7 +5,7 @@ Welcome to the scum-dev-board wiki!
 - https://www.keyelco.com/category.cfm/keyelco/Battery-Coin-Cell-Holders-Contacts-Clips/id/404
 - https://www.batteryholders.com/
 
-### Estimate of SCuM QFN dimensions for KiCad:
+### SCuM QFN dimensions for KiCad:
 Footprint Wizard Name:        QFN
 Footprint Wizard Description: Quad Flat No-lead (QFN) footprint wizard
 Pages: 3

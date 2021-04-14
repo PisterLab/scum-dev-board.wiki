@@ -1,3 +1,7 @@
+# Suppliers
+https://www.4pcb.com/
+https://www.goldphoenixpcb.com/
+
 # Settings for fabrication
 | Spec                  | Value                        | Reason                     |
 |-----------------------|------------------------------|----------------------------|
@@ -6,3 +10,9 @@
 | Finish thickness      | 0.062                        |                            |
 | Finish Plating        | ENIG/Immersion Gold/ENG Gold | So that the QuikPak sticks |
 |                       |                              |                            |
+
+# PCB Assembly
+## Gold Phoenix
+* If you want us to purchase the parts, we will need BOM in Excel sheet format with digikey part number and manufacturer part number like http://goldphoenixpcb.com/html/Support_Resource/faq.html#pa6   to quote the part cost.
+* BTW, you could also send us parts, we will produce bare boards  + assemble parts for you.
+* We have some standard resistors and caps in Stock in our factory in China, can we switch those resistors and caps to the parts we have in China? We will replace the parts with our parts with the same spec, some parts maybe need to change the supplier. The price is listed on  http://www.goldphoenixpcb.com/index.php?model=Part&func=PartCategory&op=ShowCategoryList.

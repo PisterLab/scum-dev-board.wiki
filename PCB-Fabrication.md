@@ -11,6 +11,9 @@ https://www.goldphoenixpcb.com/
 | Finish Plating        | ENIG/Immersion Gold/ENG Gold | So that the QuikPak sticks |
 | Material Type         | FR4                          |                            |
 | ITAR                  |                              |                            |
+| Gold Fingers?         |  None                        |                            |
+| Certifications & Qualifications | IPC Class 2-A600   |                            |
+
 
 # PCB Assembly
 ## Gold Phoenix

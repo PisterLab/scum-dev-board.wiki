@@ -1,0 +1,2 @@
+![front view](https://github.com/PisterLab/scum-dev-board/blob/master/mccoy/pictures/scum3c-devboard.png)
+![back view](https://github.com/PisterLab/scum-dev-board/blob/master/mccoy/pictures/scum3c-devboard_back.png)

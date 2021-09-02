@@ -8,3 +8,10 @@
 * EXT_BAT range from 2.2V to 5V
 * Voltage divider from NRF_VDDD to VDDD
 * 1.64" x 1.42"
+
+
+# Feedback 2021.09.01
+* Independentize the power input for LDO/regulator 1.1V. Put a jumper between 1.1V input and BAT_EXT
+* Replace little battery with big battery if possible: https://www.digikey.com/en/products/detail/adam-tech/BH-32C-1/13537762
+* Send this out ASAP
+* Rename to Sulu

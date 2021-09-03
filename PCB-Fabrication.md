@@ -14,6 +14,13 @@ https://www.goldphoenixpcb.com/
 | Gold Fingers?         |  None                        |                            |
 | Certifications & Qualifications | IPC Class 2-A600   |                            |
 
+# Multi-project designs
+from Gold Phoenix:
+Do you refer to multi-project panel and want to design the two different dimension boards in one panel? If so,
+
+1. Panelization of the multi-project panel must be done at customer side. We do not offer service to panelize multi-project panel. 
+2. Max size for muti-project panel is 14.5”X10”
+3. We need 40mil clearance between the boards.
 
 # PCB Assembly
 ## Gold Phoenix

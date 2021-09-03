@@ -26,5 +26,6 @@ One of the versions has DC-DC regulators. The other version has LDOs.
 * Rename to Sulu
 
 # Feedback 2021.09.02
-* Make more space for the big battery
-* or get rid of the coin cell battery
+* Make more space for the big battery 2477
+* Components for 10 boards
+* update BOM

@@ -9,9 +9,22 @@
 * Voltage divider from NRF_VDDD to VDDD
 * 1.64" x 1.42"
 
+# Voltage conversion
+One of the versions has DC-DC regulators. The other version has LDOs.
+## Regulators
+* Ablic S-85S1AB11-I6T1U
+* Ablic S-85S1AB18-I6T1U
+## LDOs
+* TLV70311DBVR
+* LP5907MFX-1-8-NOPB
+
 
 # Feedback 2021.09.01
 * Independentize the power input for LDO/regulator 1.1V. Put a jumper between 1.1V input and BAT_EXT
 * Replace little battery with big battery if possible: https://www.digikey.com/en/products/detail/adam-tech/BH-32C-1/13537762
 * Send this out ASAP
 * Rename to Sulu
+
+# Feedback 2021.09.02
+* Make more space for the big battery
+* or get rid of the coin cell battery

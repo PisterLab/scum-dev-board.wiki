@@ -29,3 +29,7 @@ One of the versions has DC-DC regulators. The other version has LDOs.
 * Make more space for the big battery 2477
 * Components for 10 boards
 * update BOM
+
+
+# SMA
+Need to keep trace less than 12.5 cm / 10 long. Don't worry about impedance. Surround with GND on all possible sides. Copy old design.

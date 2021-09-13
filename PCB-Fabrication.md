@@ -14,6 +14,9 @@ https://www.goldphoenixpcb.com/
 | Gold Fingers?         |  None                        |                            |
 | Certifications & Qualifications | IPC Class 2-A600   |                            |
 
+# Stencil
+Gold Phoenix can do a minimum stencil size of 11.8" X 15.7".
+
 # Multi-project designs
 from Gold Phoenix:
 Do you refer to multi-project panel and want to design the two different dimension boards in one panel? If so,

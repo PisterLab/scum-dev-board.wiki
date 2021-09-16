@@ -12,3 +12,6 @@ It works to just run PCBNew, then open a .kicad_pcb layout file, then go to File
 ## Teardrops
 Pcbnew 5.1.6 does not have a tool for making teardrops. Fortunately it does support addon plugins. There is one here: https://github.com/NilujePerchut/kicad_scripts/tree/master
 Simply copy-paste the `teardrops` folder into your `C:\Program Files\KiCad\share\kicad\scripting\plugins` directory on Windows.
+
+# EE stuff
+https://jansson.us/resistors.html

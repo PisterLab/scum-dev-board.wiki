@@ -25,6 +25,7 @@ Do you refer to multi-project panel and want to design the two different dimensi
 2. Max size for muti-project panel is 14.5”X10”
 3. We need 40mil clearance between the boards.
 
+With a 14.5"x10" panel, they send a 20.5"x16.5" stencil, framed by default, 0.13mm steel. 
 # PCB Assembly
 ## Gold Phoenix
 * If you want us to purchase the parts, we will need BOM in Excel sheet format with digikey part number and manufacturer part number like http://goldphoenixpcb.com/html/Support_Resource/faq.html#pa6   to quote the part cost.
